@@ -1,6 +1,10 @@
 body {
   text-align: center;
-  background-color: line;
+   background: linear-gradient(
+          90deg,
+          rgb(51, 2, 90),
+          rgb(108, 66, 143)
+        );
 }
 
 h1 {
